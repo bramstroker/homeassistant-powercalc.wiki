@@ -1,1 +1,30 @@
 TODO, write manual how to take measurements
+
+## Preparation
+
+To start measuring you'll need the following:
+
+- A computer (Windows, Linux, MacOSX) with Python 3.8 or higher
+- Supported smartplug which can accurately measure small currents (TODO, recommendations)
+- A fixture in which you can fit your light and a power plug on the other end which you can connect to your smartplug (TODO, add some pictures)
+
+## Taking measurements
+
+A script is available which will walk through different brightness and color settings and take measurements with your smart plug.
+The script can be found at the following location: https://github.com/bramstroker/homeassistant-powercalc/tree/master/utils/measure_v2
+Follow the readme to get the script up and running.
+
+Before you are going to take the actual measurements you have to select a `POWERMETER` and `LIGHT_CONTROLLER` by editting the `.env` file. You also need to set the credentials and information depending on which power meter and light controller you are using.
+
+Now start the script to begin the measurements:
+
+`python3 measure.py`
+
+The script will ask you a few questions and will start switching your light to all kind of different settings.
+Depending on the selected color mode and sleep settings this will take a while. Somewhere from a few hours to 2 days.
+
+## Prepare / finalize the files
+
+When the script has finished you can find the actual files in `/utils/measure_v2/export` directory
+
+## Making a merge request
