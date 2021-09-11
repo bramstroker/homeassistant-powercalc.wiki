@@ -14,7 +14,7 @@ A script is available which will walk through different brightness and color set
 The script can be found at the following location: https://github.com/bramstroker/homeassistant-powercalc/tree/master/utils/measure_v2
 Follow the readme to get the script up and running.
 
-Before you are going to take the actual measurements you have to select a `POWERMETER` and `LIGHT_CONTROLLER` by editting the `.env` file. You also need to set the credentials and information depending on which power meter and light controller you are using.
+Before you are going to take the actual measurements you have to select a `POWER_METER` and `LIGHT_CONTROLLER` by editting the `.env` file. You also need to set the credentials and information depending on which power meter and light controller you are using.
 
 Now start the script to begin the measurements:
 
