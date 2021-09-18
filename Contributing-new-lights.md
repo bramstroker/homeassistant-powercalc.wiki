@@ -1,5 +1,3 @@
-TODO, write manual how to take measurements
-
 ## Preparation
 
 To start measuring you'll need the following:
