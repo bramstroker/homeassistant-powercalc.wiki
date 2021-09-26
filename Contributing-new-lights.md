@@ -9,8 +9,8 @@ To start measuring you'll need the following:
 ## Taking measurements
 
 A script is available which will walk through different brightness and color settings and take measurements with your smart plug.
-The script can be found at the following location: https://github.com/bramstroker/homeassistant-powercalc/tree/master/utils/measure_v2
-Follow the [readme](https://github.com/bramstroker/homeassistant-powercalc/tree/master/utils/measure_v2/README.md) to get the script up and running.
+The script can be found at the following location: https://github.com/bramstroker/homeassistant-powercalc/tree/master/utils/measure
+Follow the [readme](https://github.com/bramstroker/homeassistant-powercalc/tree/master/utils/measure/README.md) to get the script up and running.
 
 Before you are going to take the actual measurements you have to select a `POWER_METER` and `LIGHT_CONTROLLER` by editing the `.env` file. You also need to set the credentials and information depending on which power meter and light controller you are using.
 
@@ -25,7 +25,7 @@ Depending on the selected color mode and sleep settings this will take a while. 
 
 ## Prepare / finalize the files
 
-When the script has finished you can find the actual files in `/utils/measure_v2/export` directory.
+When the script has finished you can find the actual files in `/utils/measure/export` directory.
 
 You can inspect the CSV files for correctness by checking for 0 values or large inconsistencies.
 When everything looks fine you can safely remove the CSV file (only keep the .csv.gz file) as this is not needed when submitting to the repository.
