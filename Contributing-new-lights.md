@@ -27,7 +27,9 @@ Depending on the selected color mode and sleep settings this will take a while. 
 
 When the script has finished you can find the actual files in `/utils/measure_v2/export` directory.
 
-You can inspect the CSV files for correctness by checking for 0 values or large insonsistencies.
+You can inspect the CSV files for correctness by checking for 0 values or large inconsistencies.
 When everything looks fine you can safely remove the CSV file (only keep the .csv.gz file) as this is not needed when submitting to the repository.
 
 ## Submitting your work with a Pull Request
+
+To create a PR you first have to fork the repository (make your own copy). You can do that with the fork button on the top right.
