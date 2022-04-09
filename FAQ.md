@@ -3,7 +3,8 @@
 - [What is the difference between power and energy?](#what-is-the-difference-between-power-and-energy)
 - [Why is no power sensor appearing for my light?](#why-is-no-power-sensor-appearing-for-my-light)
 - [I don't see energy appearing in the energy dashboard, why is that?](#i-dont-see-energy-appearing-in-the-energy-dashboard-why-is-that)
-- [How can I setup an energy sensor for a device which has no entity in HA?](how-can-i-setup-an-energy-sensor-for-a-device-which-has-no-entity-in-ha)
+- [How can I setup an energy sensor for a device which has no entity in HA?](#how-can-i-setup-an-energy-sensor-for-a-device-which-has-no-entity-in-ha)
+- [My light model is not supported, what can I do?](#my-light-model-is-not-supported-what-can-i-do)
 
 ## What is the difference between power and energy?
 
@@ -24,3 +25,12 @@ It can take up to an hour for HA to gather statistics for the energy sensor. So 
 ## How can I setup an energy sensor for a device which has no entity in HA?
 
 See the [Daily fixed energy](https://github.com/bramstroker/homeassistant-powercalc#daily-fixed-energy) option in the Readme.
+
+## My light model is not supported, what can I do?
+
+New LUT files are created by measuring the light bulbs using an automated script. 
+To run this script you'll need the bulb itself, a smart plug , some technical affinity and some time. See [Contributing new light](https://github.com/bramstroker/homeassistant-powercalc/wiki/Contributing-new-lights) for some documentation how to do this.
+
+When you can't contribute for whatever reason you can request a new light model on the [discussion section](https://github.com/bramstroker/homeassistant-powercalc/discussions/categories/request-light-models). However it is no certainty if and when it will be added.
+
+Alternatively you can use the `fixed` or `linear` modes for manual configuration to get an approximation. 
