@@ -16,3 +16,7 @@ On my machine:
 
 Set `POWER_METER` in the .env to `ocr`, and run as usual either native or with docker.
 See https://github.com/bramstroker/homeassistant-powercalc/blob/master/utils/measure/README.md#start-measurements
+
+## Tested power meters
+
+The OCR tool is tested with Zhurui PR10. Probably others could also work.
