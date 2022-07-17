@@ -33,3 +33,8 @@ When everything looks fine you can safely remove the CSV file (only keep the .cs
 ## Submitting your work with a Pull Request
 
 To create a PR you first have to fork the repository (make your own copy). You can do that with the fork button on the top right.
+
+
+### Common Problems
+
+Some power sensors, such as Arlec PC191HA, PC287HA appear not able to sense small amounts of current/power.
