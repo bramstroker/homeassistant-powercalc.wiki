@@ -23,6 +23,15 @@ Now start the script to begin the measurements:
 The script will ask you a few questions and will start switching your light to all kind of different settings.
 Depending on the selected color mode and sleep settings this will take a while. Somewhere from a few hours to 2 days.
 
+### Troubleshooting
+
+#### The globe is not reading on my power meter
+
+Sometimes, measuring multiple of the same light is required to get an accurate set of readings.
+
+To do this, use the [group integration](https://www.home-assistant.io/integrations/group/) - ensure your lights are configured in an identical fashion.
+
+
 ## Prepare / finalize the files
 
 When the script has finished you can find the actual files in `/utils/measure/export` directory.
