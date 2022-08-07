@@ -31,6 +31,11 @@ Sometimes, measuring multiple of the same light is required to get an accurate s
 
 To do this, use the [group integration](https://www.home-assistant.io/integrations/group/) - ensure your lights are configured in an identical fashion.
 
+#### Which color modes do I measure?
+
+The best way to tell if unclear, particularly for Tuya based light models, is to check the raw contents of your `config/.storage/core.entity_registry` to find the `supported_color_modes` entry for your device.
+
+
 
 ## Prepare / finalize the files
 
