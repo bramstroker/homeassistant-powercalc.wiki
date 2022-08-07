@@ -35,7 +35,8 @@ To do this, use the [group integration](https://www.home-assistant.io/integratio
 
 The best way to tell if unclear, particularly for Tuya based light models, is to check the raw contents of your `config/.storage/core.entity_registry` to find the `supported_color_modes` entry for your device.
 
-
+Note: some lights incorrectly claim multiple modes which are incompatible. ie; Hue/Sat and Brightness. This conflicts with the HomeAssistant light model guidance.
+For now, record for all modes, but submit a bug upstream.
 
 ## Prepare / finalize the files
 
