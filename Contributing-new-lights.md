@@ -3,7 +3,7 @@
 To start measuring you'll need the following:
 
 - A computer (Windows, Linux, MacOSX) with Python 3.8 or higher
-- Supported smartplug which can accurately measure small currents (TODO, recommendations)
+- Supported smartplug which can accurately measure small currents (Shelly, Kasa/Tapo, todo other recommendations)
 - A fixture in which you can fit your light and a power plug on the other end which you can connect to your smartplug (TODO, add some pictures)
 
 ## Taking measurements
