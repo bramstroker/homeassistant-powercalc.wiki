@@ -1,3 +1,7 @@
+## Warning!
+
+Incorrect use of electrical and measuring devices carries a risk of electric shock (electrocution). It can cause serious injury or even death!
+
 ## Preparation
 
 To start measuring you'll need the following:
