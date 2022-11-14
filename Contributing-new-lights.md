@@ -67,6 +67,8 @@ When the script has finished you can find the actual files in `/utils/measure/ex
 You can inspect the CSV files for correctness by checking for 0 values or large inconsistencies.
 When everything looks fine you can safely remove the CSV file (only keep the .csv.gz file) as this is not needed when submitting to the repository.
 
+Next create a manufacturer and model folders in data directory and copy the files there. See the other directories for examples how this is structured.
+
 ## Submitting your work with a Pull Request
 
 To create a PR you first have to fork the repository (make your own copy). You can do that with the fork button on the top right.
