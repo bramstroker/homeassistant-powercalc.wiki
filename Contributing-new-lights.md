@@ -30,6 +30,8 @@ The script will ask you a few questions and will start switching your light to a
 Depending on the selected color mode and sleep settings this will take a while. Somewhere from a few hours to 2 days.
 
 ### Troubleshooting
+#### Tuya power plug will not connect
+For Tuya measuring devices, disable or delete the plug from local tuya and reboot the plug as they only support 1 connection at a time.
 
 #### The globe is not reading on my power meter
 
