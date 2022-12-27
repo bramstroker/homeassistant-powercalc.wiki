@@ -48,19 +48,7 @@ For now, record for all modes, but submit a bug upstream.
 
 ## Measure smart speakers
 
-For smart speakers (for example Sonos, Google Home etc) you can use the following procedure.
-Typically these devices use more power depending on the volume level. We are going to use the linear strategy for this with the calibrate option.
-To get started you can use the following model.json as your template:
-
-To measure you can use average option of the measure tool. We are going to sample 60 seconds using the following command:
-`python3 measure.py average 60` 
-
-Docker: `docker run --env-file=.env bramgerritsen/powercalc-measure:latest average 60`
-
-1. Measure the standby power of the speaker. Make sure your devices is in off or idle state in HA. Next run the measure command, and add the value to `standby_power` in model.json
-2. Measure the power for each volume level, starting with 10 until 100 (with steps of 10 between). We do that by streaming a song from Spotify, recommended song Come Around Again by Armin van Buuren (https://open.spotify.com/track/55Y4oE6oE6XBT2e71vK2yA?si=4aaeb58ca55a4766). First set the volume level to 10 in HA with the mediaplayer control. Play the song and just after you start it run the measure command. Rinse and repeat 10 times. Add all the values to the calibrate table in model.json
-3. Measure when muted. Play the song again and mute the volume with the mediaplayer control. Run the measure command again. Add this value to the 0 key in the calibrate table
-4. Modify the other fields (name, measure_description, measure_device etc.) to match your case.
+Version 1.2.0 of the measure script fully automates the measurement session for smart speakers. Just select "Smart speaker" in the first step of the wizard.
 
 ## Prepare / finalize the files
 
