@@ -21,6 +21,7 @@ Before you are going to take the actual measurements you have to select a `POWER
 > NOTE: make sure you temporarily pause possible automations you have in HA for your lights, so the light won't be switched in the middle of measuring session.
 
 Next, you'll need to take note of the `supported_color_modes` of the light you are about to measure. You can find that in "Developer tools" -> "States". Search for your entity there and look at the attributes column. For each of the supported color modes you need to run the measure tool.
+When the `xy` is in the supported modes you'll need to choose `hs` in the measure tool, as this is just another representation of a color.
 
 Now start the script to begin the measurements:
 
