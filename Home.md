@@ -1,3 +1,1 @@
-Welcome to the homeassistant-powercalc wiki!
-
-Here you will find more information and help. See the sidebar for other pages.
+All documentation have been moved to https://homeassistant-powercalc.readthedocs.io/en/latest/
