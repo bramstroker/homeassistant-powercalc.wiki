@@ -1,1 +1,1 @@
-All documentation have been moved to https://homeassistant-powercalc.readthedocs.io/en/latest/
+All documentation have been moved to https://docs.powercalc.nl
